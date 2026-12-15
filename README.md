@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0392-is-subsequence) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -313,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0216-combination-sum-iii](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0216-combination-sum-iii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->

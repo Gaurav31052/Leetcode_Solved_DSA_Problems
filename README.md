@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0392-is-subsequence) |
+| [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Hash Table
@@ -318,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->

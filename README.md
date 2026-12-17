@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0735-asteroid-collision) |
+| [0746-min-cost-climbing-stairs](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0994-rotting-oranges](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1207-unique-number-of-occurrences) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0392-is-subsequence) |
+| [0746-min-cost-climbing-stairs](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |

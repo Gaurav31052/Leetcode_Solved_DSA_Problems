@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0062-unique-paths) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1903-largest-odd-number-in-string) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0392-is-subsequence) |
@@ -329,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

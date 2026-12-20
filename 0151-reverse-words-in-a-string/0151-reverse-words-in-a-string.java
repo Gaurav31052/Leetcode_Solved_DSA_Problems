@@ -1,20 +1,12 @@
 class Solution {
     public String reverseWords(String s) {
-        StringBuilder st = new StringBuilder();
-        String res = "";
-        
+        StringBuilder res = new StringBuilder();
+        String[] words = s.split("\\s+");
 
-        for(int i=s.length()-1;i>=0;i--){
-            if(s.charAt(i)== ' ' && i != 0){
-                res += st.reverse();
-                res += " ";
-                st.delete(0,st.length());
-            }
-            else{
-            st.append(s.charAt(i));
-            }
+        for(int i = words.length-1; i>=0; i--){
+            res.append(words[i]);
+            res.append(" ");
         }
-          res += st.reverse();
-          return res.trim().replaceAll("\\s+", " ");
+        return res.toString().trim();
     }
 }

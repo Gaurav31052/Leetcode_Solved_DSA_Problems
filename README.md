@@ -338,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0338-counting-bits) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 ## Memoization
 |  |
 | ------- |

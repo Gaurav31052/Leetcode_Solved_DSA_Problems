@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0649-dota2-senate) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0399-evaluate-division](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0435-non-overlapping-intervals) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/2300-successful-pairs-of-spells-and-potions) |

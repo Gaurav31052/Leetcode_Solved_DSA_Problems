@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1021-remove-outermost-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/2390-removing-stars-from-a-string) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0994-rotting-oranges](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1004-max-consecutive-ones-iii) |
@@ -358,4 +360,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1143-longest-common-subsequence) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0072-edit-distance](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0151-reverse-words-in-a-string) |
+| [0208-implement-trie-prefix-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0394-decode-string) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0014-longest-common-prefix) |
+| [0208-implement-trie-prefix-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0208-implement-trie-prefix-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0133-clone-graph](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0133-clone-graph) |
+| [0208-implement-trie-prefix-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [1207-unique-number-of-occurrences](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0901-online-stock-span](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/0933-number-of-recent-calls) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Gaurav31052/Leetcode_Solved_DSA_Problems/tree/master/2336-smallest-number-in-infinite-set) |
